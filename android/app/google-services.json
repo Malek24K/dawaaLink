@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1842874949",
+    "project_id": "dawa-link",
+    "storage_bucket": "dawa-link.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1842874949:android:a9e74d6fe5af11d96b712c",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1842874949-mkecs3i60n1fbdetsa52tekkdcek0ti2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCitKdfKpHnjA9_QHt81VxN39xhbvH4ZB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1842874949-mkecs3i60n1fbdetsa52tekkdcek0ti2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
